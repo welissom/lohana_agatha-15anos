@@ -509,3 +509,62 @@ body {
     color: var(--gold);
     margin-right: 5px;
 }
+
+/* Galeria de Imagens nas Dicas de Presente */
+.gift-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.gift-images img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.gift-images img:hover {
+    transform: scale(1.12);
+    box-shadow: 0 6px 15px rgba(145, 88, 88, 0.25);
+    z-index: 2;
+}
+
+/* Faz o card de perfumes ocupar as 2 colunas no computador para acomodar as 6 fotos */
+@media (min-width: 600px) {
+    .gift-item-full {
+        grid-column: span 2;
+    }
+}
+
+.gift-images-perfumes img {
+    width: 85px;
+    height: 85px;
+}
+
+/* Centraliza verticalmente o card de Vale Presente ao lado do de Calçados */
+.gift-item-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ajuste das fotos para telas pequenas de celular */
+@media (max-width: 400px) {
+    .gift-images img {
+        width: 70px;
+        height: 90px;
+    }
+    .gift-images-perfumes img {
+        width: 75px;
+        height: 75px;
+    }
+}
